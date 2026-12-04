@@ -1,11 +1,11 @@
 source 'https://rubygems.org'
 
 # Bundle edge Rails instead: gem 'rails', github: 'rails/rails'
-gem 'rails', '4.0.1'
+gem 'rails', '8.1.4.1'
 
 # Use sqlite3 as the database for Active Record
 group :development do
-	gem 'sqlite3', '1.3.8'
+	gem 'sqlite3', '2.10.2'
 end
 
 # Use mysql2 in production
@@ -14,7 +14,7 @@ group :production do
 end
 
 # Use SCSS for stylesheets
-gem 'sass-rails', '~> 4.0.0'
+gem 'sass-rails', '~> 6.0.0'
 
 # Use Uglifier as compressor for JavaScript assets
 gem 'uglifier', '>= 1.3.0'
